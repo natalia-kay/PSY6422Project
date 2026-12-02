@@ -1,2 +1,2 @@
 # PSY6422Project
-My Data and Management Coursework
+My Data Management and Visualisation Coursework
