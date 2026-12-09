@@ -1,0 +1,40 @@
+{
+  "chart": {
+    "title": "Share of marine territorial waters that are protected",
+    "subtitle": "Marine protected areas are regions of intertidal or sub-tidal land and associated water, flora and fauna, and cultural and historical features that have been legally or effectively reserved for protection.",
+    "citation": "Protected Planet WDPA and WD-OECM data, UNEP-WCMC and IUCN, via World Bank (2026)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/marine-protected-areas?v=1&csvType=full&useColumnShortNames=false",
+    "selection": [
+      "India",
+      "World",
+      "Bangladesh",
+      "Pakistan",
+      "Australia",
+      "United States",
+      "United Kingdom",
+      "Maldives",
+      "Brazil",
+      "Chile",
+      "Norway"
+    ]
+  },
+  "columns": {
+    "Marine protected areas (% of territorial waters)": {
+      "titleShort": "Marine protected areas (% of territorial waters)",
+      "titleLong": "Marine protected areas (% of territorial waters)",
+      "shortUnit": "%",
+      "unit": "% of territorial waters",
+      "timespan": "2013-2025",
+      "type": "Numeric",
+      "owidVariableId": 1293874,
+      "shortName": "er_mrn_ptmr_zs",
+      "lastUpdated": "2026-07-27",
+      "nextUpdate": "2027-01-23",
+      "citationShort": "Protected Planet WDPA and WD-OECM data, UNEP-WCMC and IUCN, via World Bank (2026) – processed by Our World in Data",
+      "citationLong": "Protected Planet WDPA and WD-OECM data, UNEP-WCMC and IUCN, via World Bank (2026) – processed by Our World in Data. “Marine protected areas (% of territorial waters)” [dataset]. Protected Planet WDPA and WD-OECM data, UNEP-WCMC and IUCN, via World Bank, “World Development Indicators 129” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1293874.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-10-09",
+  "activeFilters": {}
+}

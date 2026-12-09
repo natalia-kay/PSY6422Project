@@ -1,8 +1,31 @@
 ---
 title: "Natalia Kay PSY6422 Project"
+subtitle: "Regional Data on Marine Protected Areas against Global Target"
 author: "Natalia Kay"
 format: html
 editor: visual
 ---
 
 ## Overview
+
+## Research Question
+
+## Data Origins
+
+## Coding
+
+### 1. Load Data
+
+### 2. Clean Data
+
+### 3. Visualised Data
+
+## Analysis
+
+## Future Directions
+
+## Summary
+
+### Conclusion
+
+### Reflection
